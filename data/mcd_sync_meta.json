@@ -1,12 +1,12 @@
 {
-  "last_synced_ist": "29-Dec-2026 01:57 PM IST",
+  "last_synced_ist": "29-Dec-2026 02:14 PM IST",
   "source_url": "https://mcdonline.nic.in/portal/fetchBookingUnbookingList",
   "total_records": 129392,
   "active_bookings": 129196,
   "unbooked_records": 196,
-  "delta_since_prev": 16,
+  "delta_since_prev": 0,
   "latest_booking_date": "24-12-2026",
-  "mcd_future_date_typos": 1,
+  "mcd_future_date_typos": 10,
   "zones_synced": 12,
   "failed_zones": {},
   "zone_counts": {
@@ -23,7 +23,7 @@
     "SOUTH ZONE": 17260,
     "WEST ZONE": 18939
   },
-  "parquet_size_mb": 8.99,
+  "parquet_size_mb": 9.0,
   "data_hash": "832fe24a3c547fd7",
-  "changed": true
+  "changed": false
 }
