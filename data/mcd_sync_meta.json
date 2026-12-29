@@ -1,0 +1,29 @@
+{
+  "last_synced_ist": "29-Dec-2026 01:57 PM IST",
+  "source_url": "https://mcdonline.nic.in/portal/fetchBookingUnbookingList",
+  "total_records": 129392,
+  "active_bookings": 129196,
+  "unbooked_records": 196,
+  "delta_since_prev": 16,
+  "latest_booking_date": "24-12-2026",
+  "mcd_future_date_typos": 1,
+  "zones_synced": 12,
+  "failed_zones": {},
+  "zone_counts": {
+    "CENTRAL ZONE": 18184,
+    "CITY S.P. ZONE": 8535,
+    "CIVIL LINE ZONE": 5469,
+    "KAROL BAGH ZONE": 7457,
+    "KESHAVPURAM ZONE": 6066,
+    "NAJAFGARH ZONE": 11860,
+    "NARELA ZONE": 4267,
+    "ROHINI ZONE": 6976,
+    "SHAHDARA NORTH ZONE": 10388,
+    "SHAHDARA SOUTH ZONE": 13991,
+    "SOUTH ZONE": 17260,
+    "WEST ZONE": 18939
+  },
+  "parquet_size_mb": 8.99,
+  "data_hash": "832fe24a3c547fd7",
+  "changed": true
+}
