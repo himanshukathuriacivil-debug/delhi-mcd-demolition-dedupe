@@ -1,0 +1,40 @@
+name: Auto-Sync MCD Delhi Booking List
+
+on:
+  schedule:
+    # Runs daily at 02:30 AM IST (21:00 UTC)
+    - cron: "0 21 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-mcd:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install minimal sync dependencies
+        run: pip install pandas pyarrow requests
+
+      - name: Pull all 12 MCD Zones
+        run: python sync_mcd_bookings.py --workers 3
+
+      - name: Commit & push only if MCD data changed
+        run: |
+          git config user.name "MCD Auto-Sync Bot"
+          git config user.email "actions@github.com"
+          git add data/mcd_bookings.parquet data/mcd_sync_meta.json
+          if git diff --staged --quiet; then
+            echo "No changes from MCD portal."
+          else
+            git commit -m "Auto-sync MCD Delhi booking list ($(date -u +'%Y-%m-%d'))"
+            git push
+          fi
